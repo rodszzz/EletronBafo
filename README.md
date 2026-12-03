@@ -55,6 +55,16 @@ Este projeto foi um **estudo de software embarcado em uma ESP32**, com três foc
 
 > Use sempre pinos do **ADC1** (32 a 39) para leituras analógicas com o Wi-Fi ativo. O ADC2 conflita com o rádio.
 
+## 📊 Análise dos dados coletados
+
+Os testes ficam salvos na memória flash e podem ser exportados para análise posterior. Abaixo, uma planilha feita com os dados reais coletados pelo projeto, com placar de posições, evolução por horário e testes por categoria.
+
+<div align="center">
+<a href="docs/analise_dados.pdf"><img src="docs/analise_dados.png" alt="Planilha com gráficos e placar dos dados coletados" width="900"></a>
+
+<sub>Clique na imagem para abrir o <a href="docs/analise_dados.pdf">PDF completo</a>.</sub>
+</div>
+
 ## 🔋 Montagem com bateria
 
 O guia completo (lista de materiais, diagrama, tabela de ligações, ajustes de `config.h`, autonomia, montagem por etapas, cuidados de segurança e problemas comuns) está em:
@@ -120,6 +130,7 @@ EletronBafo/
 ## 📚 Documentação
 
 - [CIRCUITO.md](CIRCUITO.md): montagem com bateria
+- [docs/analise_dados.pdf](docs/analise_dados.pdf): planilha com gráficos e placar dos dados coletados
 - [docs/FIRMWARE.md](docs/FIRMWARE.md): fluxo de uso, calibração do MQ-3, calibração da bateria e ajustes em `config.h`
 
 ## 📄 Licença
